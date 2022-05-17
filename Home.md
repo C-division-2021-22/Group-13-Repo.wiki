@@ -5,7 +5,7 @@
 |-----|-----|-------|-------|------|-----|
 |1.|TEJU KUTRE|COMPUTER SCIENCE|BELAGAVI|TRAVELING,MUSIC,DRAWING|![](https://github.com/Teju-Kutre/images/blob/main/wiki_images/teju_kutre.jpeg)|
 |2.|MEENAXI S|ELECTRONIC AND COMMUNICATION|GHATAPRABHA|WRITING AND DRAWING|![IMG_20220516_110357](https://user-images.githubusercontent.com/105492984/168525892-969528c8-fbed-454f-84a2-b717325963c4.jpg)|
-|3.|ONKAR R THORUSHE|ELECTRONICS AND COMMUNICATION|UGAR KH|GAMING,CRICKET|
+|3.|ONKAR R THORUSHE|ELECTRONICS AND COMMUNICATION|UGAR KH|GAMING,CRICKET|![image](https://user-images.githubusercontent.com/105492987/168872924-ba4ce9b0-99d1-4efa-9f65-064e124f3bb0.png)|
 |4.|Suyash Sharma|Computer Science|Rajasthan|Watching movie|<img src="/C-division-2021-22/Group-13-Repo/blob/main/WhatsApp%20Image%202022-05-17%20at%209.02.17%20PM%20(2).jpeg?raw=true)" width=140 height=140>|
 
 
