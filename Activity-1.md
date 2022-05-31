@@ -9,4 +9,10 @@
 |7|How much clothes it should fold at a time?|one||yes||
 |8|What type of clothes it should fold?|T-shirt/shirt|||yes|
 |9|What should be the budget?|3000|||yes|
-|10|Can the machine fold pants?|No||yes||                                                  
+|10|Can the machine fold pants?|No||yes||  
+|11|Do you want any box attached  to it for storing cloth?|yes||yes|
+|12|Its should be waterproof or not?|yes||yes|
+|13|What should be the weight of the machine?|Less than 2kg|||Yes|
+|14|What material do you need the machine to be?|Stainless steel|yes|
+|15|What size of T-Shirt should the machine fold?|medium|yes|
+                                            
