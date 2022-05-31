@@ -15,4 +15,9 @@
 |13|What should be the weight of the machine?|Less than 2kg|||Yes|
 |14|What material do you need the machine to be?|Stainless steel|yes|
 |15|What size of T-Shirt should the machine fold?|medium|yes|
+|16|Do you want any rubber at bottom of the box to prevent skidding?|Yes||yes|
+|17|Do you want any more addition features in the machine?|No|||yes|
+|18|Do you want the machine to be operated through a wireless device?|Yes||yes|
+|19|Do you want the machine to be user friendly?|Yes|yes|
+|20|What is the time limit for the machine to be completed?|3 months|||yes|
                                             
